@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.next/
+dist/
+build/
+.env
+.env.*
+*.log
+.DS_Store
+*.tsbuildinfo
+
+brief.json
+brief.html
+log.txt
